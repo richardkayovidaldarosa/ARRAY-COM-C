@@ -18,7 +18,7 @@ int main(){
     total = preco * quantidade;
 
     printf("Produto: %s\n" ,produto);
-
+    printf("")
     
 
 }
